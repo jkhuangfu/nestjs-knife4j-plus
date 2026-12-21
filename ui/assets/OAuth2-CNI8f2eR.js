@@ -1,0 +1,1 @@
+import{N as o,O as r,U as n,Q as s,G as a}from"./vue-vendor-CrSV_Q_v.js";import{_ as c}from"./doc-CyA8sCJ6.js";import"./antd-vue-Dy25Raog.js";const _={};function f(u,t){const e=o("a-row");return r(),n(e,null,{default:s(()=>[...t[0]||(t[0]=[a(" 我是OAuth2回调页面 ",-1)])],void 0,!0),_:1})}const i=c(_,[["render",f]]);export{i as default};
