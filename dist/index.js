@@ -9,7 +9,7 @@ function normalizePrefix(prefix) {
     const withLeading = trimmed.startsWith('/') ? trimmed : `/${trimmed}`;
     return withLeading.endsWith('/') ? withLeading : `${withLeading}/`;
 }
-const stripTrailingSlash = (p) => p.length > 1 && p.endsWith('/') ? p.slice(0, -1) : p;
+const stripTrailingSlash = (p) => (p.length > 1 && p.endsWith('/') ? p.slice(0, -1) : p);
 const notInstalled = (pkg) => new Error(`${pkg} is not installed. Run \`npm install ${pkg}\` (or pnpm/yarn add ${pkg}) and try again.`);
 function isMissingModuleError(error, pkg) {
     if (typeof error !== 'object' || error === null || !('code' in error))

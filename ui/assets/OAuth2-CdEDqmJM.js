@@ -1,0 +1,1 @@
+import{_ as o,r as n,o as r,c as s,w as a,g as c}from"./doc-ChRdzkil.js";const _={};function u(f,e){const t=n("a-row");return r(),s(t,null,{default:a(()=>[...e[0]||(e[0]=[c(" 我是OAuth2回调页面 ",-1)])],void 0,!0),_:1})}const l=o(_,[["render",u]]);export{l as default};
